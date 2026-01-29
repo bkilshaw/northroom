@@ -17,7 +17,7 @@ defmodule NorthroomWeb.Router do
   scope "/", NorthroomWeb do
     pipe_through :browser
 
-    get "/", PageController, :home
+    live "/", Live.ChatLive
   end
 
   # Other scopes may use custom stacks.
